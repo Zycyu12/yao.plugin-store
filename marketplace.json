@@ -10,14 +10,16 @@
       "title": "仓库说明 README",
       "path": "README.md",
       "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/README.md",
-      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/README.md"
+      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/README.md",
+      "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/cf4adae98eb2/download?agent=script"
     },
     {
       "id": "disclaimer",
       "title": "托管与法律声明",
       "path": "DISCLAIMER.md",
       "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/DISCLAIMER.md",
-      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/DISCLAIMER.md"
+      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/DISCLAIMER.md",
+      "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/a1bff1b09900/download?agent=script"
     }
   ],
   "plugins": [
@@ -86,44 +88,52 @@
           "title": "插件说明 README",
           "path": "plugins/official.pet/README.md",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/README.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/README.md"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/README.md",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/4d2640bf1492/download?agent=script"
         },
         {
           "id": "license",
           "title": "插件部分代码许可 LICENSE (MIT)",
           "path": "plugins/official.pet/LICENSE",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/LICENSE",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/LICENSE"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/LICENSE",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/7117be56cb41/download?agent=script"
         },
         {
           "id": "third-party",
           "title": "第三方声明、署名与修改说明",
           "path": "plugins/official.pet/THIRD_PARTY_NOTICES.md",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/THIRD_PARTY_NOTICES.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/THIRD_PARTY_NOTICES.md"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/THIRD_PARTY_NOTICES.md",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/6fa8ca5dea56/download?agent=script"
         },
         {
           "id": "cc-license",
           "title": "CC BY-NC-SA 4.0 完整文本",
           "path": "plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/cb75b8e139f2/download?agent=script"
         },
         {
           "id": "mit-dsh-pet",
           "title": "上游 MIT — PC2005-cloud/dsh-pet",
           "path": "plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/82ce552ecb8b/download?agent=script"
         },
         {
           "id": "mit-dafeiyu",
           "title": "上游 MIT — QCYTSN/dsh-dafeiyu",
           "path": "plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/fa5185a50cd6/download?agent=script"
         }
-      ]
+      ],
+      "storeDownload": "https://zycyu2026.dpdns.org/store/api/files/477381b403ca/download?agent=script",
+      "storeIcon": "https://zycyu2026.dpdns.org/store/api/files/89af50aa04f7/download?agent=script"
     },
     {
       "id": "official.test-kit",
@@ -214,23 +224,35 @@
           "title": "插件说明 README",
           "path": "plugins/official.test-kit/README.md",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/README.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/README.md"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/README.md",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/094a342c88bc/download?agent=script"
         },
         {
           "id": "license",
           "title": "许可协议 LICENSE (MIT)",
           "path": "plugins/official.test-kit/LICENSE",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/LICENSE",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/LICENSE"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/LICENSE",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/9e1fa84ef4b1/download?agent=script"
         },
         {
           "id": "third-party",
           "title": "第三方声明",
           "path": "plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md"
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
+          "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/4d7f5179f6d4/download?agent=script"
         }
-      ]
+      ],
+      "storeDownload": "https://zycyu2026.dpdns.org/store/api/files/57232e01f112/download?agent=script",
+      "storeIcon": "https://zycyu2026.dpdns.org/store/api/files/c82cf56493c5/download?agent=script"
     }
-  ]
+  ],
+  "store": {
+    "provider": "爻文件商店",
+    "note": "自建文件仓库：主人电脑开机时在线，周末在线概率更高；离线时客户端会自动回退到其他 GitHub 线路。",
+    "mirrorManifestFileId": "e390e777b470",
+    "uid": "YaoOfficial",
+    "base": "https://zycyu2026.dpdns.org/store/"
+  }
 }
