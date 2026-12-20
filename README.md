@@ -1,31 +1,43 @@
-# 爻 Orbit 插件仓库 | Yao Orbit Plugin Store
+# 爻 Orbit 官方插件仓库
 
-本仓库是 **Yao Orbit** 的官方开源插件托管与分发平台，仅用于免费、非商业性的插件展示与下载。
-This repository is the official open-source plugin hosting and distribution platform for **Yao Orbit**, provided solely for free, non-commercial plugin listing and download.
+**Yao Orbit Official Plugin Store** — 爻 Orbit 官方插件的清单、文档与安装包托管仓库。
 
-## 许可与法律声明 | License & Legal Notice
+- 应用内入口：`插件 → 插件商店`（联网读取根目录 [`marketplace.json`](./marketplace.json)）
+- 仓库地址：<https://github.com/Zycyu12/yao.orbit_plugin-store>
+- 法律与下架说明：[`DISCLAIMER.md`](./DISCLAIMER.md)
 
-**本仓库不适用单一的仓库级开源许可证。** 仓库内不同插件可能为原创，或基于第三方开源项目微调，适用各自独立的许可证与声明。
-**No single repository-wide open-source license applies to this repository.** Plugins within this repository may be original works or adaptations of third-party open-source projects, and each is governed by its own separate license and notices.
+## 仓库结构
 
-- 使用、修改、分发或二次创作任何插件前，必须查阅该插件所在目录内的 `LICENSE`、`README` 或 `THIRD_PARTY_NOTICES` 文件。未随包提供独立许可文件的原创插件，默认仅允许在原始未修改形态下免费下载使用，不视为授予任何商业授权或默示再许可。
-  Before using, modifying, distributing, or creating derivative works from any plugin, you must review the `LICENSE`, `README`, or `THIRD_PARTY_NOTICES` file in that plugin's directory. For original plugins without a separate license file, only free download and use in unmodified form is permitted by default; no commercial authorization or implied sublicense is granted.
+```text
+.
+├── README.md                 # 仓库导航（本文件）
+├── DISCLAIMER.md             # 仓库级托管声明、免责声明与侵权通知流程
+├── marketplace.json          # 插件商店清单：版本、下载地址、SHA-256、许可与文档索引
+└── plugins/
+    └── <plugin.id>/          # 每个插件独立目录，可单独新增、更新或移除
+        ├── README.md         # 插件功能、权限与使用说明
+        ├── LICENSE           # 该插件代码的许可协议
+        ├── THIRD_PARTY_NOTICES.md  # 该插件涉及的第三方版权、来源与修改说明
+        ├── licenses/         # 第三方许可全文（如适用）
+        └── icon.webp         # 商店列表图标
+```
 
-- 第三方衍生内容均保留原作者署名、版权声明及原许可协议。任何第三方许可要求（包括但不限于禁止商业使用、相同方式共享、署名要求）仅适用于对应插件，并优先于本说明。
-  All third-party derivative content retains original author attribution, copyright notices, and original license terms. Any third-party license requirements (including but not limited to non-commercial use, share-alike, and attribution) apply only to the corresponding plugin and prevail over this notice.
+插件安装包（ZIP）托管在 **GitHub Releases**，每个插件使用独立版本标签；`marketplace.json` 中记录文件大小、SHA-256 与下载地址。应用下载后会校验哈希，并安装到应用内部插件目录；用户需要时可以手动导出 ZIP 到任意目录。
 
-- 本仓库整体不授予任何商业使用、付费售卖、付费插件包或商业再分发授权。如需商业用途，必须自行获得相关权利人的单独书面授权。
-  This repository grants no commercial use, paid sale, paid plugin bundle, or commercial redistribution authorization. Any commercial use requires separate written permission from the relevant rights holders.
+## 插件列表
 
-- 本仓库仅提供托管与分发，不对第三方插件的合法性、安全性、兼容性或持续可用性作任何保证。
-  This repository only provides hosting and distribution and makes no guarantees regarding the legality, security, compatibility, or continued availability of any third-party plugin.
+| 插件 ID | 名称 | 版本 | 许可摘要 | 详细声明 |
+| --- | --- | --- | --- | --- |
+| `official.pet` | 大肥鱼桌宠 | `1.0.0` | 插件代码 MIT；角色与动画素材 CC BY-NC-SA 4.0（**禁止商用**） | [`plugins/official.pet/README.md`](./plugins/official.pet/README.md) · [`LICENSE`](./plugins/official.pet/LICENSE) · [`THIRD_PARTY_NOTICES.md`](./plugins/official.pet/THIRD_PARTY_NOTICES.md) |
+| `official.test-kit` | 权限与控件测试台 | `1.0.0` | 原创插件，MIT License | [`plugins/official.test-kit/README.md`](./plugins/official.test-kit/README.md) · [`LICENSE`](./plugins/official.test-kit/LICENSE) · [`THIRD_PARTY_NOTICES.md`](./plugins/official.test-kit/THIRD_PARTY_NOTICES.md) |
 
-## 免责声明 | Disclaimer
+## 许可提示（请先阅读）
 
-所有插件均按“原样 (AS IS)”提供，不附带任何明示或暗示担保，包括但不限于适销性、特定用途适用性及不侵权担保。使用者自行承担使用风险；因使用或分发插件产生的任何直接或间接损失，本仓库所有者不承担责任。
-All plugins are provided "AS IS", without any express or implied warranties, including but not limited to merchantability, fitness for a particular purpose, and non-infringement. Users assume all risks; the repository owner is not liable for any direct or indirect damages arising from use or distribution.
+本仓库**不适用单一的仓库级开源许可证**。每个插件都是独立作品，可能包含原创代码、第三方开源代码和第三方素材，授权范围以该插件目录内的 `LICENSE`、`THIRD_PARTY_NOTICES.md` 及 `licenses/` 为准。
 
-## 插件清单 | Plugin List
+- 使用、修改或再分发任何插件前，请先阅读对应插件目录下的许可与声明文件。
+- 第三方代码、角色形象与动画素材的权利仍归原作者所有；本项目不主张相关第三方素材的所有权，也不代表其作者或任何品牌方的官方背书。
+- 涉及角色素材的插件受 **CC BY-NC-SA 4.0** 约束：必须署名、注明修改、以相同方式共享，且**不得用于商业用途**。
+- 本仓库仅提供免费、非商业性的插件托管与分发，不构成法律意见，也不对第三方内容作任何明示或默示担保。完整条款见 [`DISCLAIMER.md`](./DISCLAIMER.md)。
 
-插件列表、版本与下载路径以根目录 `marketplace.json` 为准。
-For plugin listings, versions, and download paths, please refer to `marketplace.json` in the root directory.
+如发现侵权、权利归属错误或需要下架内容，请按 [`DISCLAIMER.md`](./DISCLAIMER.md) 中的通知流程联系维护者；紧急版权投诉也可直接通过 GitHub 的 DMCA 流程提交。
