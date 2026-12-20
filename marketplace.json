@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "爻官方插件商店",
-  "updatedAt": "2026-12-20T13:30:54+08:00",
+  "updatedAt": "2026-12-20T18:30:51+08:00",
   "repo": "https://github.com/Zycyu12/yao.plugin-store",
   "minHostVersion": "0.1.40",
   "repoDocs": [
@@ -28,7 +28,7 @@
       "name": "大肥鱼桌宠",
       "version": "1.0.0",
       "author": "爻官方",
-      "description": "在桌面悬浮社区开源角色「大肥鱼」（鲸鱼娘）：120 组 412×344 逐帧动画，跟随 AI 工作、思考、等待、完成、出错等状态变化；支持四档大小、长按菜单、点击互动、拖动/甩出、双击连续选点走位与自动睡眠。",
+      "description": "在桌面悬浮社区开源角色「大肥鱼」（鲸鱼娘）：120 组 412×344 逐帧动画，跟随 AI 工作、思考、等待、完成、出错等状态变化；支持四档大小、长按菜单、点击互动、拖动/甩出、双击连续选点走位与自动睡眠。已补齐全生命周期错误捕获与异常兜底提示，并通过官方签名校验。",
       "categories": [
         "桌宠",
         "互动"
@@ -45,8 +45,8 @@
       "releaseTag": "official.pet-v1.0.0",
       "file": {
         "name": "official-pet-1.0.0.zip",
-        "size": 466011763,
-        "sha256": "a977552d0abed64eb4c516047b2c9cf4e7cc54402871fa4932dc8bb6db1f1b7a"
+        "size": 466014046,
+        "sha256": "d3be50c1941ea56fe4781815bd9f361a3f3dd19d1f98e145f436b7611f5d4f86"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.pet-v1.0.0/official-pet-1.0.0.zip",
       "mirrorUrl": "",
@@ -140,7 +140,7 @@
       "name": "权限与控件测试台",
       "version": "1.0.0",
       "author": "爻官方",
-      "description": "官方测试插件：覆盖权限分组、六个控件位置、回复渲染、字体、插件设置项、参数校验、存储/定时器/渲染异常与崩溃恢复等自测入口。",
+      "description": "官方测试插件：覆盖权限分组、六个控件位置、渲染/字体/上下文读取，并在设置页顶部提供「错误测试区」：参数校验、限频、存储/定时器/渲染异常、附件边界、弹窗限频降级、崩溃恢复与报告兜底。",
       "categories": [
         "工具",
         "开发"
@@ -157,8 +157,8 @@
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 34602,
-        "sha256": "3f4b112a715466c0b2457370dcd139c3dc0475cf5b141c1735c59ac827cedd2d"
+        "size": 39824,
+        "sha256": "da94a4b25468d0174b6c05ea5949a62fe008c432075a0deff478a34c7306e799"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
