@@ -48,7 +48,7 @@
 - 角色「大肥鱼」（鲸鱼娘）的逐帧动画素材来自开源项目 **DSH Pet**（`PC2005-cloud/dsh-pet`），经社区移植项目 **DSH 大肥鱼悬浮窗 / dsh-dafeiyu**（`QCYTSN/dsh-dafeiyu`）整理为 412×344 透明 WebP 帧序列；本插件使用其全部 120 组片段（27,648 帧），保持 412×344 原分辨率与 24fps 节奏（帧间隔 42ms），重命名为 `assets/pet_<clip>_<NNN>.webp`。
 - 形象授权：**CC BY-NC-SA 4.0**（署名—非商业性使用—相同方式共享 4.0 国际）。角色原型「溟月」出自 B 站 @上善无形，DeepSeek 版女仆鲸鱼娘设计出自 B 站 @ZipZipPipe；项目与 DeepSeek 官方无关。
 - 项目代码许可：DSH Pet 与 dsh-dafeiyu 的代码均为 MIT License；完整署名、来源 commit、修改说明与许可文本见 [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)。
-- 因角色素材为 CC BY-NC-SA 4.0，**本插件随角色素材不得用于商业用途**；如要商业分发，请替换为自有或已获商业授权的素材。
+- 因角色素材为 CC BY-NC-SA 4.0，**角色形象与动画素材（及其随附部分）不得用于商业用途**；插件部分原创代码仍适用 MIT 协议。如要商业分发，请替换为自有或已获商业授权的素材。
 - 本插件不包含任何自绘角色；交互编排、状态机、气泡/菜单场景合成与设置逻辑为本插件基于爻宿主 `system.overlay` 接口独立编写，未复制参考项目的 Java 源码。
 - 以上开源声明仅归属本插件，不写入 App 全局声明。若后续维护者引入任何第三方素材，请同步更新本文件与 `THIRD_PARTY_NOTICES.md`。
 
@@ -56,13 +56,13 @@
 
 本插件采用**按内容分别授权**的方式，插件目录与安装包内均附带以下文件：
 
-- [`LICENSE`](./LICENSE)：仅适用于本插件原创 JS/TS 代码与文档的 MIT License（Copyright (c) 2026 Zycyu12）；不适用于角色与动画素材。
+- [`LICENSE`](./LICENSE)：仅适用于本插件部分原创代码与文档（交互编排、状态机、场景合成与设置逻辑；Copyright (c) 2026 Zycyu12）的 MIT License；不适用于角色与动画素材或上游项目代码。
 - [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)：上游项目来源、作者、所用提交、修改说明、角色形象出处与非官方背书声明。
 - `licenses/MIT-PC2005-cloud-dsh-pet.txt`：上游 `PC2005-cloud/dsh-pet` 的 MIT 许可全文。
 - `licenses/MIT-QCYTSN-dsh-dafeiyu.txt`：上游 `QCYTSN/dsh-dafeiyu` 的 MIT 许可全文。
 - `licenses/CC-BY-NC-SA-4.0.txt`：角色形象与动画素材适用的 CC BY-NC-SA 4.0 完整许可文本（官方链接：<https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.zh-hans>）。
 
-再分发时请保留上述全部文件与署名；如修改角色素材或本插件素材部分，须注明修改并以 CC BY-NC-SA 4.0 相同方式共享。**本插件安装包整体不得用于商业用途**。如要商业使用，必须自行获得相关权利人的书面授权，或替换掉全部 CC BY-NC-SA 4.0 素材。
+再分发时请保留上述全部文件与署名；如修改角色素材或本插件素材部分，须注明修改并以 CC BY-NC-SA 4.0 相同方式共享。上述非商业限制仅针对角色形象与动画素材及其随附部分，不影响插件部分原创代码在 MIT 协议下的授权；如需将角色素材用于商业用途，必须自行获得相关权利人的书面授权，或替换掉全部 CC BY-NC-SA 4.0 素材。
 
 ## 开发说明
 
