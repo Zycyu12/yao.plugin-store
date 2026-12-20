@@ -1,9 +1,9 @@
-# 爻 Orbit 官方插件仓库
+# 爻官方插件仓库
 
-**Yao Orbit Official Plugin Store** — 爻 Orbit 官方插件的清单、文档与安装包托管仓库。
+**Yao Official Plugin Store** — 爻官方插件的清单、文档与安装包托管仓库。
 
 - 应用内入口：`插件 → 插件商店`（联网读取根目录 [`marketplace.json`](./marketplace.json)）
-- 仓库地址：<https://github.com/Zycyu12/yao.orbit_plugin-store>
+- 仓库地址：<https://github.com/Zycyu12/yao.plugin-store>
 - 法律与下架说明：[`DISCLAIMER.md`](./DISCLAIMER.md)
 
 ## 仓库结构

@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "name": "爻 Orbit 官方插件商店",
-  "updatedAt": "2026-12-20T11:20:34+08:00",
-  "repo": "https://github.com/Zycyu12/yao.orbit_plugin-store",
-  "minHostVersion": "0.1.39",
+  "name": "爻官方插件商店",
+  "updatedAt": "2026-12-20T12:01:09+08:00",
+  "repo": "https://github.com/Zycyu12/yao.plugin-store",
+  "minHostVersion": "0.1.40",
   "repoDocs": [
     {
       "id": "readme",
       "title": "仓库说明 README",
       "path": "README.md",
-      "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/README.md",
-      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/README.md"
+      "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/README.md",
+      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/README.md"
     },
     {
       "id": "disclaimer",
       "title": "托管与法律声明",
       "path": "DISCLAIMER.md",
-      "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/DISCLAIMER.md",
-      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/DISCLAIMER.md"
+      "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/DISCLAIMER.md",
+      "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/DISCLAIMER.md"
     }
   ],
   "plugins": [
@@ -25,19 +25,28 @@
       "id": "official.pet",
       "name": "大肥鱼桌宠",
       "version": "1.0.0",
-      "author": "Pocket AI 官方",
+      "author": "爻官方",
       "description": "在桌面悬浮社区开源角色「大肥鱼」（鲸鱼娘）：120 组 412×344 逐帧动画，跟随 AI 工作、思考、等待、完成、出错等状态变化；支持四档大小、长按菜单、点击互动、拖动/甩出、双击连续选点走位与自动睡眠。",
-      "categories": ["桌宠", "互动"],
-      "tags": ["桌宠", "鲸鱼娘", "逐帧动画", "悬浮窗", "互动"],
-      "icon": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/icon.webp",
-      "iconMirror": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/icon.webp",
+      "categories": [
+        "桌宠",
+        "互动"
+      ],
+      "tags": [
+        "桌宠",
+        "鲸鱼娘",
+        "逐帧动画",
+        "悬浮窗",
+        "互动"
+      ],
+      "icon": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/icon.webp",
+      "iconMirror": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/icon.webp",
       "releaseTag": "official.pet-v1.0.0",
       "file": {
         "name": "official-pet-1.0.0.zip",
-        "size": 466165983,
-        "sha256": "d8a70ffc1fd33cbc4e9511cf55f79db18be67978d5cdfda3fa4784a70e23db7e"
+        "size": 466011763,
+        "sha256": "a977552d0abed64eb4c516047b2c9cf4e7cc54402871fa4932dc8bb6db1f1b7a"
       },
-      "downloadUrl": "https://github.com/Zycyu12/yao.orbit_plugin-store/releases/download/official.pet-v1.0.0/official-pet-1.0.0.zip",
+      "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.pet-v1.0.0/official-pet-1.0.0.zip",
       "mirrorUrl": "",
       "license": {
         "code": "MIT",
@@ -46,55 +55,73 @@
         "summary": "插件原创代码 MIT；角色形象与动画素材 CC BY-NC-SA 4.0，须署名、注明修改、相同方式共享，禁止商业使用。"
       },
       "permissions": [
-        { "id": "system.overlay", "reason": "通过宿主托管的悬浮窗接口显示桌宠、状态气泡、长按菜单与双击选点层。" },
-        { "id": "system.timer", "reason": "驱动空闲随机动画、平滑走位阶段切换、临时气泡与选点层超时收起。" },
-        { "id": "ui.settings", "reason": "在插件设置页注册显示开关、四档角色大小、气泡大小、不透明度、活泼程度、走动速度、跟随状态与演示按钮。" },
-        { "id": "ui.toast", "reason": "在缺少悬浮窗权限、权限就绪或从菜单收起桌宠时给出简短提示。" },
-        { "id": "chat.meta", "reason": "只在用户开启「跟随 AI 状态」时读取 AI 活动状态，不读取任何对话正文。" },
-        { "id": "storage.kv", "reason": "记住桌宠在屏幕上的位置，下次打开仍停在上次的位置。" }
+        {
+          "id": "system.overlay",
+          "reason": "通过宿主托管的悬浮窗接口显示桌宠、状态气泡、长按菜单与双击选点层。"
+        },
+        {
+          "id": "system.timer",
+          "reason": "驱动空闲随机动画、平滑走位阶段切换、临时气泡与选点层超时收起。"
+        },
+        {
+          "id": "ui.settings",
+          "reason": "在插件设置页注册显示开关、四档角色大小、气泡大小、不透明度、活泼程度、走动速度、跟随状态与演示按钮。"
+        },
+        {
+          "id": "ui.toast",
+          "reason": "在缺少悬浮窗权限、权限就绪或从菜单收起桌宠时给出简短提示。"
+        },
+        {
+          "id": "chat.meta",
+          "reason": "只在用户开启「跟随 AI 状态」时读取 AI 活动状态，不读取任何对话正文。"
+        },
+        {
+          "id": "storage.kv",
+          "reason": "记住桌宠在屏幕上的位置，下次打开仍停在上次的位置。"
+        }
       ],
       "docs": [
         {
           "id": "readme",
           "title": "插件说明 README",
           "path": "plugins/official.pet/README.md",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/README.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/README.md"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/README.md",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/README.md"
         },
         {
           "id": "license",
           "title": "代码许可 LICENSE (MIT)",
           "path": "plugins/official.pet/LICENSE",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/LICENSE",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/LICENSE"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/LICENSE",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/LICENSE"
         },
         {
           "id": "third-party",
           "title": "第三方声明与署名",
           "path": "plugins/official.pet/THIRD_PARTY_NOTICES.md",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/THIRD_PARTY_NOTICES.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/THIRD_PARTY_NOTICES.md"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/THIRD_PARTY_NOTICES.md",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/THIRD_PARTY_NOTICES.md"
         },
         {
           "id": "cc-license",
           "title": "CC BY-NC-SA 4.0 完整文本",
           "path": "plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/CC-BY-NC-SA-4.0.txt"
         },
         {
           "id": "mit-dsh-pet",
           "title": "上游 MIT — PC2005-cloud/dsh-pet",
           "path": "plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-PC2005-cloud-dsh-pet.txt"
         },
         {
           "id": "mit-dafeiyu",
           "title": "上游 MIT — QCYTSN/dsh-dafeiyu",
           "path": "plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/licenses/MIT-QCYTSN-dsh-dafeiyu.txt"
         }
       ]
     },
@@ -102,19 +129,28 @@
       "id": "official.test-kit",
       "name": "权限与控件测试台",
       "version": "1.0.0",
-      "author": "Pocket AI 官方",
+      "author": "爻官方",
       "description": "官方测试插件：覆盖权限分组、六个控件位置、回复渲染、字体、插件设置项、参数校验、存储/定时器/渲染异常与崩溃恢复等自测入口。",
-      "categories": ["工具", "开发"],
-      "tags": ["测试", "权限", "控件", "开发", "自测"],
-      "icon": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.test-kit/icon.webp",
-      "iconMirror": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.test-kit/icon.webp",
+      "categories": [
+        "工具",
+        "开发"
+      ],
+      "tags": [
+        "测试",
+        "权限",
+        "控件",
+        "开发",
+        "自测"
+      ],
+      "icon": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/icon.webp",
+      "iconMirror": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/icon.webp",
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 51791,
-        "sha256": "551eb3b90b02b694e984559d1111bb2c478139c6d9173e622c667ee30d0887ad"
+        "size": 34602,
+        "sha256": "3f4b112a715466c0b2457370dcd139c3dc0475cf5b141c1735c59ac827cedd2d"
       },
-      "downloadUrl": "https://github.com/Zycyu12/yao.orbit_plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
+      "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
       "license": {
         "code": "MIT",
@@ -123,40 +159,76 @@
         "summary": "原创插件，不含第三方素材；MIT License，允许修改、再分发与商业使用，须保留版权与许可声明。"
       },
       "permissions": [
-        { "id": "ui.layout", "reason": "在全部 6 个开放位置注册测试控件，验证位置数量与分组。" },
-        { "id": "ui.render", "reason": "接管当前最后一条 AI 回复的渲染并绘制批注，验证修改界面主权限。" },
-        { "id": "ui.font", "reason": "通过宿主字体通道切换聊天页与侧边栏的测试字体。" },
-        { "id": "ui.settings", "reason": "注册测试设置项，验证设置项分组与读写。" },
-        { "id": "chat.read", "reason": "读取当前最新一条消息并用其原文生成渲染内容。" },
-        { "id": "chat.meta", "reason": "读取当前 API 配置、厂商、模型与时间等上下文并展示在提示里。" },
-        { "id": "chat.send", "reason": "点击按钮时向输入框填入测试文本。" },
-        { "id": "system.timer", "reason": "定时刷新底部胶囊上的测试状态。" },
-        { "id": "ui.toast", "reason": "点击按钮时弹出带插件图标的应用内提示。" },
-        { "id": "ui.clipboard", "reason": "点击按钮时复制一段测试文本到剪贴板。" },
-        { "id": "storage.kv", "reason": "验证插件私有存储的读写与隔离。" },
-        { "id": "ui.openUrl", "reason": "验证外部链接权限（默认关闭，可按需授权）。" }
+        {
+          "id": "ui.layout",
+          "reason": "在全部 6 个开放位置注册测试控件，验证位置数量与分组。"
+        },
+        {
+          "id": "ui.render",
+          "reason": "接管当前最后一条 AI 回复的渲染并绘制批注，验证修改界面主权限。"
+        },
+        {
+          "id": "ui.font",
+          "reason": "通过宿主字体通道切换聊天页与侧边栏的测试字体。"
+        },
+        {
+          "id": "ui.settings",
+          "reason": "注册测试设置项，验证设置项分组与读写。"
+        },
+        {
+          "id": "chat.read",
+          "reason": "读取当前最新一条消息并用其原文生成渲染内容。"
+        },
+        {
+          "id": "chat.meta",
+          "reason": "读取当前 API 配置、厂商、模型与时间等上下文并展示在提示里。"
+        },
+        {
+          "id": "chat.send",
+          "reason": "点击按钮时向输入框填入测试文本。"
+        },
+        {
+          "id": "system.timer",
+          "reason": "定时刷新底部胶囊上的测试状态。"
+        },
+        {
+          "id": "ui.toast",
+          "reason": "点击按钮时弹出带插件图标的应用内提示。"
+        },
+        {
+          "id": "ui.clipboard",
+          "reason": "点击按钮时复制一段测试文本到剪贴板。"
+        },
+        {
+          "id": "storage.kv",
+          "reason": "验证插件私有存储的读写与隔离。"
+        },
+        {
+          "id": "ui.openUrl",
+          "reason": "验证外部链接权限（默认关闭，可按需授权）。"
+        }
       ],
       "docs": [
         {
           "id": "readme",
           "title": "插件说明 README",
           "path": "plugins/official.test-kit/README.md",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.test-kit/README.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.test-kit/README.md"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/README.md",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/README.md"
         },
         {
           "id": "license",
           "title": "许可协议 LICENSE (MIT)",
           "path": "plugins/official.test-kit/LICENSE",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.test-kit/LICENSE",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.test-kit/LICENSE"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/LICENSE",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/LICENSE"
         },
         {
           "id": "third-party",
           "title": "第三方声明",
           "path": "plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
-          "url": "https://raw.githubusercontent.com/Zycyu12/yao.orbit_plugin-store/main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
-          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.orbit_plugin-store@main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md"
+          "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md",
+          "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/THIRD_PARTY_NOTICES.md"
         }
       ]
     }
