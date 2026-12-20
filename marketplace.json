@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "爻官方插件商店",
-  "updatedAt": "2026-12-20T12:01:09+08:00",
+  "updatedAt": "2026-12-20T13:30:54+08:00",
   "repo": "https://github.com/Zycyu12/yao.plugin-store",
   "minHostVersion": "0.1.40",
   "repoDocs": [
@@ -52,7 +52,7 @@
         "code": "MIT",
         "assets": "CC-BY-NC-SA-4.0",
         "commercialUseAllowed": false,
-        "summary": "插件原创代码 MIT；角色形象与动画素材 CC BY-NC-SA 4.0，须署名、注明修改、相同方式共享，禁止商业使用。"
+        "summary": "插件部分代码为原创（交互逻辑、状态机、场景编排与设置逻辑），采用 MIT 协议；角色形象与动画素材来自开源项目 DSH Pet（PC2005-cloud/dsh-pet）与 DSH 大肥鱼悬浮窗（QCYTSN/dsh-dafeiyu），采用 CC BY-NC-SA 4.0 协议；本插件对素材进行了重命名、整理与逐帧动画适配，修改说明与完整署名见 THIRD_PARTY_NOTICES.md。"
       },
       "permissions": [
         {
@@ -90,14 +90,14 @@
         },
         {
           "id": "license",
-          "title": "代码许可 LICENSE (MIT)",
+          "title": "插件部分代码许可 LICENSE (MIT)",
           "path": "plugins/official.pet/LICENSE",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/LICENSE",
           "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/LICENSE"
         },
         {
           "id": "third-party",
-          "title": "第三方声明与署名",
+          "title": "第三方声明、署名与修改说明",
           "path": "plugins/official.pet/THIRD_PARTY_NOTICES.md",
           "url": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.pet/THIRD_PARTY_NOTICES.md",
           "mirrorUrl": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.pet/THIRD_PARTY_NOTICES.md"
@@ -156,7 +156,7 @@
         "code": "MIT",
         "assets": "",
         "commercialUseAllowed": true,
-        "summary": "原创插件，不含第三方素材；MIT License，允许修改、再分发与商业使用，须保留版权与许可声明。"
+        "summary": "插件代码为原创，不含第三方素材，采用 MIT 协议。"
       },
       "permissions": [
         {
