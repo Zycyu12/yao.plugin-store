@@ -2,11 +2,13 @@ MIT License
 
 Copyright (c) 2026 Zycyu12
 
-This MIT License applies ONLY to the original plugin source code (JS/TS) and
-documentation authored for this plugin. It does NOT apply to the character
-design, character images, animation frames, or other third-party assets
-distributed with this plugin. Those assets remain under CC BY-NC-SA 4.0 and
-the upstream notices described in THIRD_PARTY_NOTICES.md.
+This MIT License applies ONLY to the original plugin-specific source code
+(interaction orchestration, state machine, declarative scene composition and
+settings logic) and documentation authored for this plugin. It does NOT apply
+to the character design, character images, animation frames, upstream source
+code, or other third-party assets distributed with this plugin. Those assets
+remain under CC BY-NC-SA 4.0 and the upstream notices described in
+THIRD_PARTY_NOTICES.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -26,5 +28,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Note: Because this plugin bundles CC BY-NC-SA 4.0 character and animation
-assets, the combined plugin package may NOT be used for commercial purposes.
+Note: The character design and animation assets bundled with this plugin are
+licensed under CC BY-NC-SA 4.0 and may NOT be used for commercial purposes.
+This restriction applies to those assets (and any distribution of them), not
+to the original plugin-specific code licensed under MIT above.
