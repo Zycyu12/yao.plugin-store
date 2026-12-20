@@ -38,7 +38,7 @@
 
 ## 许可与声明
 
-- 本插件为原创测试插件，未包含第三方代码、角色形象、字体或动画素材。
+- 本插件代码为原创，未包含第三方代码、角色形象、字体或动画素材。
 - 插件代码与文档适用 [`LICENSE`](./LICENSE)（MIT License，Copyright (c) 2026 Zycyu12）。
 - 第三方组件声明见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
-- 再分发时请保留 `LICENSE` 与本说明文件；MIT 许可允许修改、再分发与商业使用，但须保留版权与许可声明，且不附带任何担保。
+- 再分发时请保留 `LICENSE` 与本说明文件；完整许可文本见 `LICENSE`。
