@@ -157,8 +157,8 @@
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 51411,
-        "sha256": "6df2875beb879639a2ad7a27e0405bf05227b1e5ad62314e8a3ec8707a76f3c1"
+        "size": 3797438,
+        "sha256": "4f09f23840840c04123740e5bbbf0a7a5ed56340d6a111b36905baf8ddd418a0"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
@@ -166,7 +166,7 @@
         "code": "MIT",
         "assets": "",
         "commercialUseAllowed": true,
-        "summary": "插件代码为原创，不含第三方素材，采用 MIT 协议。"
+        "summary": "插件代码为原创，采用 MIT 协议；内含 Ma Shan Zheng 字体（SIL OFL 1.1），见 THIRD_PARTY_NOTICES.md。"
       },
       "permissions": [
         {
