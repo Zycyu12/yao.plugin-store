@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "爻官方插件商店",
-  "updatedAt": "2026-12-22T12:50:53+08:00",
+  "updatedAt": "2026-12-22T22:30:20+08:00",
   "repo": "https://github.com/Zycyu12/yao.plugin-store",
   "minHostVersion": "0.1.40",
   "repoDocs": [
@@ -157,8 +157,8 @@
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 3797438,
-        "sha256": "4f09f23840840c04123740e5bbbf0a7a5ed56340d6a111b36905baf8ddd418a0"
+        "size": 3798433,
+        "sha256": "4b918a59502ef871ce1c6d302a5c7425420cbf20d6a1dd302c027e7aa8e9614d"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
