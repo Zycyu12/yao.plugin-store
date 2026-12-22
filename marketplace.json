@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "爻官方插件商店",
-  "updatedAt": "2026-12-20T18:30:51+08:00",
+  "updatedAt": "2026-12-22T12:50:53+08:00",
   "repo": "https://github.com/Zycyu12/yao.plugin-store",
   "minHostVersion": "0.1.40",
   "repoDocs": [
@@ -140,7 +140,7 @@
       "name": "权限与控件测试台",
       "version": "1.0.0",
       "author": "爻官方",
-      "description": "官方测试插件：覆盖权限分组、六个控件位置、渲染/字体/上下文读取，并在设置页顶部提供「错误测试区」：参数校验、限频、存储/定时器/渲染异常、附件边界、弹窗限频降级、崩溃恢复与报告兜底。",
+      "description": "官方测试插件：提供零费用本地对话配置「测试台本地处理」，支持流式/思考测试、对话切协作审批、协作授权后的只读关键词操作与合法 JSON 脚本兜底；支持注册/修改/删除配置、修改或删除清空协作授权、插件一次性申请协作授权（红色警告 + 3 秒等待）。",
       "categories": [
         "工具",
         "开发"
@@ -157,8 +157,8 @@
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 39824,
-        "sha256": "da94a4b25468d0174b6c05ea5949a62fe008c432075a0deff478a34c7306e799"
+        "size": 50657,
+        "sha256": "2c920c309c4e2c8fe56ff068ab21e2289157527f67072f1807e1326288c3242b"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
@@ -212,6 +212,10 @@
         {
           "id": "storage.kv",
           "reason": "验证插件私有存储的读写与隔离。"
+        },
+        {
+          "id": "chat.provider",
+          "reason": "注册一个不带密钥与地址的本地对话配置，用户手动选中后零费用测试流式回复、推理分片与协作工具调用。"
         },
         {
           "id": "ui.openUrl",
