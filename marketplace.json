@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "爻官方插件商店",
-  "updatedAt": "2026-12-22T22:30:20+08:00",
+  "updatedAt": "2026-12-22T22:49:35+08:00",
   "repo": "https://github.com/Zycyu12/yao.plugin-store",
   "minHostVersion": "0.1.40",
   "repoDocs": [
@@ -45,8 +45,8 @@
       "releaseTag": "official.pet-v1.0.0",
       "file": {
         "name": "official-pet-1.0.0.zip",
-        "size": 466014046,
-        "sha256": "d3be50c1941ea56fe4781815bd9f361a3f3dd19d1f98e145f436b7611f5d4f86"
+        "size": 466013845,
+        "sha256": "5c766842dcae7b142bcb032d112615f96e7e08c3a620aa4365430c5e43a0c22d"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.pet-v1.0.0/official-pet-1.0.0.zip",
       "mirrorUrl": "",
