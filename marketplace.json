@@ -157,8 +157,8 @@
       "releaseTag": "official.test-kit-v1.0.0",
       "file": {
         "name": "official-testkit-1.0.0.zip",
-        "size": 50657,
-        "sha256": "2c920c309c4e2c8fe56ff068ab21e2289157527f67072f1807e1326288c3242b"
+        "size": 51411,
+        "sha256": "6df2875beb879639a2ad7a27e0405bf05227b1e5ad62314e8a3ec8707a76f3c1"
       },
       "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.0/official-testkit-1.0.0.zip",
       "mirrorUrl": "",
