@@ -49,7 +49,7 @@
 
 ## 许可与声明
 
-- 本插件代码为原创，未包含第三方代码、角色形象、字体或动画素材。
+- 本插件代码为原创，未包含第三方代码、角色形象、字体或动画素材；本插件不打包任何字体文件。「切换字体」仅调用宿主 `ui.setFont("serif")`，使用宿主内置的 Ma Shan Zheng（OFL 1.1）字体，声明见宿主开源许可页。
 - 插件代码与文档适用 [`LICENSE`](./LICENSE)（MIT License，Copyright (c) 2026 Zycyu12）。
 - 第三方组件声明见 [`THIRD_PARTY_NOTICES.md`](./THIRD_PARTY_NOTICES.md)。
 - 再分发时请保留 `LICENSE` 与本说明文件；完整许可文本见 `LICENSE`。
