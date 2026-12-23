@@ -138,7 +138,7 @@
     {
       "id": "official.test-kit",
       "name": "权限与控件测试台",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": "爻官方",
       "description": "官方测试插件：提供零费用本地对话配置「测试台本地处理」，支持流式/思考测试、对话切协作审批、协作授权后的只读关键词操作与合法 JSON 脚本兜底；支持注册/修改/删除配置、修改或删除清空协作授权、插件一次性申请协作授权（红色警告 + 3 秒等待）。",
       "categories": [
@@ -154,13 +154,13 @@
       ],
       "icon": "https://raw.githubusercontent.com/Zycyu12/yao.plugin-store/main/plugins/official.test-kit/icon.webp",
       "iconMirror": "https://cdn.jsdelivr.net/gh/Zycyu12/yao.plugin-store@main/plugins/official.test-kit/icon.webp",
-      "releaseTag": "official.test-kit-v1.0.1",
+      "releaseTag": "official.test-kit-v1.0.2",
       "file": {
-        "name": "official-testkit-1.0.1.zip",
-        "size": 3805624,
-        "sha256": "6e50efe14e1f0256d42254e6b73681105848bd2e89eb019f65f4438e6031e11b"
+        "name": "official-testkit-1.0.2.zip",
+        "size": 3806281,
+        "sha256": "26e7762e6ded1a16b7aa3437653eba3d481756243f609d6ea97617f0044518b8"
       },
-      "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.1/official-testkit-1.0.1.zip",
+      "downloadUrl": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.2/official-testkit-1.0.2.zip",
       "mirrorUrl": "",
       "license": {
         "code": "MIT",
@@ -248,7 +248,7 @@
           "storeUrl": "https://zycyu2026.dpdns.org/store/api/files/4d7f5179f6d4/download?agent=script"
         }
       ],
-      "storeDownload": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.1/official-testkit-1.0.1.zip",
+      "storeDownload": "https://github.com/Zycyu12/yao.plugin-store/releases/download/official.test-kit-v1.0.2/official-testkit-1.0.2.zip",
       "storeIcon": "https://zycyu2026.dpdns.org/store/api/files/c82cf56493c5/download?agent=script"
     }
   ],
